@@ -57,6 +57,19 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Defined in `web/.env.local.example`. Never commit real keys; copy the example file and fill in values locally.
 
+## Publish to GitHub
+
+1. Create a new empty repository on [GitHub](https://github.com/new) (no README, no `.gitignore`, no license—this repo already has them).
+2. From your machine, add the remote and push:
+
+```bash
+cd /path/to/Debriefer
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git push -u origin main
+```
+
+Use SSH instead if you prefer: `git@github.com:YOUR_USERNAME/YOUR_REPO.git`.
+
 ## License
 
 Add a `LICENSE` file in the repository root if you want to specify terms for others.
