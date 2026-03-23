@@ -5,7 +5,9 @@ export function areaLabel(value: string): string {
 }
 
 export function eventTypeLabels(types: string[]): string[] {
-  const m = new Map(EVENT_TYPE_OPTIONS.map((o) => [o.value, o.label]));
+  const m = new Map<string, string>(
+    EVENT_TYPE_OPTIONS.map((o): [string, string] => [o.value, o.label])
+  );
   return types.map((t) => m.get(t) ?? t);
 }
 
